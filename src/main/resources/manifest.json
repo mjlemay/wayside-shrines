@@ -1,7 +1,7 @@
 {
     "Group": "Mertie",
     "Name": "Wayside Shrines",
-    "Version": "0.1.0",
+    "Version": "0.2.0",
     "Description": "Little shrines to help you on your travels.",
     "Authors": [
         {
@@ -19,7 +19,7 @@
     "OptionalDependencies": {
         
     },
-    "ServerVersion": ">=0.7.1 <0.8.0",
+    "ServerVersion": ">=0.8.0 <0.9.0",
     "Main": "dev.hytalemodding.WaysideShrines",
     "UpdateChecker": {
         "CurseForge": ""
